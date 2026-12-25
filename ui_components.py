@@ -54,7 +54,7 @@ def render_footer() -> None:
             <p><a href="https://github.com/qurrrrsebastian-prog" target="_blank" style="color:{PRIMARY};text-decoration:none;">GitHub</a> · 
             <a href="https://www.linkedin.com/in/avatarputrasigit/" target="_blank" style="color:{PRIMARY};text-decoration:none;">LinkedIn</a> · 
             <a href="mailto:putraavaar@gmail.com" style="color:{PRIMARY};text-decoration:none;">Email</a></p>
-            <p>Built with ❤️ by Avatar Putra Sigit | Founder @AVA.Group | © 2026</p>
+            <p>Built with ❤️ by Avatar Putra Sigit | © 2026</p>
         </div>""",
         unsafe_allow_html=True,
     )
