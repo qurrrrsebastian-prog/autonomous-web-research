@@ -1,67 +1,33 @@
-# Project #16 — Autonomous Web Research Agent
+# Job Search Agent
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.10%2B-blue?style=flat&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white" />
-  <img src="https://img.shields.io/badge/DuckDuckGo-DE5833?style=flat&logo=duckduckgo&logoColor=white" />
-  <img src="https://img.shields.io/badge/Agentic%20AI-7B2CBF?style=flat" />
-  <img src="https://img.shields.io/badge/License-MIT-green?style=flat" />
-</p>
+Searches the web for job openings, compares them with a list of skills and gives each one a match score.
 
-> AI agent yang mencari lowongan kerja di LinkedIn, JobStreet, Kalibrr, Glints — lalu cocokkan dengan skill kamu. Auto fallback data demo + skill match scoring.
+A learning project from June 2026, built with AI assistance.
 
----
+## What it does
 
-## Demo Langsung
+- Writes the search queries, reads the results and scores them.
+- Save, compare and review past searches.
+- Exports results to CSV.
 
-[![Deploy to Streamlit Cloud](https://img.shields.io/badge/Deploy-Streamlit%20Cloud-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://share.streamlit.io/deploy?repository=qurrrrsebastian-prog/autonomous-web-research)
+## Good to know
 
-**Tech Stack:** `DuckDuckGo Search` · `LangChain` · `Skill Matching` · `Streamlit` · `CSV Export`
+When a search returns too few results, the app shows built-in demo jobs. Those are examples, not real openings.
 
----
+## Run it
 
-## Fitur
-
-| Fitur | Status |
-|-------|--------|
-| Multi-platform job search | ✅ |
-| Skill match scoring | ✅ |
-| CSV export hasil | ✅ |
-| Auto fallback demo data | ✅ |
-| Direct link ke job portal | ✅ |
-| Tema gelap AVA purple | ✅ |
-
----
-
-## Cara Menjalankan
+The AI features need a free [Groq](https://console.groq.com) API key in `GROQ_API_KEY`.
 
 ```bash
 git clone https://github.com/qurrrrsebastian-prog/autonomous-web-research.git
 cd autonomous-web-research
 pip install -r requirements.txt
+export GROQ_API_KEY="your_key"   # PowerShell: $env:GROQ_API_KEY="your_key"
 streamlit run app.py
 ```
 
-## Deploy ke Streamlit Cloud (GRATIS)
+## Built with
 
-1. [share.streamlit.io](https://share.streamlit.io) → Login GitHub
-2. **New app** → Pilih repo ini
-3. **Deploy** (tidak perlu API key!)
+Python, Streamlit, Groq (Llama 3.3 70B), DuckDuckGo Search, BeautifulSoup, SQLite
 
----
-
-## Struktur Project
-
-```
-autonomous-web-research/
-├── app.py              # Main Streamlit app (32KB)
-├── requirements.txt    # Dependencies
-├── .streamlit/
-│   └── config.toml    # AVA purple branding
-├── .gitignore
-└── LICENSE            # MIT License
-```
-
----
-
-**Dibuat oleh:** [Avatar Putra Sigit](https://github.com/qurrrrsebastian-prog)
+MIT License · [Avatar Putra Sigit](https://github.com/qurrrrsebastian-prog)
